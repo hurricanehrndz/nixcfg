@@ -34,6 +34,7 @@ in
 
   homebrew.casks = [
     "1password"
+    "google-chrome"
   ];
 
   system.primaryUser = "${username}";
